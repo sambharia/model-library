@@ -12019,6 +12019,22 @@
       },
       "type": "chat"
     },
+    "kimi-k3p1-pro": {
+      "_config_source": "pricing_only",
+      "_lastUpdated": "2026-11-26T08:59:05.000Z",
+      "id": "kimi-k3p1-pro",
+      "pricing": {
+        "currency": "USD",
+        "tokens": {
+          "cached_input": 0.2,
+          "input": 2,
+          "output": 10,
+          "unit": "USD_per_million_tokens"
+        },
+        "type": "pay_as_you_go"
+      },
+      "type": "chat"
+    },
     "nomic-ai/nomic-embed-text-v1": {
       "_lastUpdated": "2026-06-16T09:18:38.000Z",
       "_parameters": [

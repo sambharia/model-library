@@ -13387,7 +13387,7 @@
       "type": "chat"
     },
     "gemini-4-argon": {
-      "_lastUpdated": "2026-11-12T11:28:43.000Z",
+      "_lastUpdated": "2026-12-01T06:13:17.000Z",
       "_parameters": [
         {
           "defaultValue": 256,
@@ -13572,9 +13572,9 @@
         },
         "currency": "USD",
         "tokens": {
-          "cached_input": 0.1,
-          "input": 2,
-          "output": 10,
+          "cached_input": 0.2,
+          "input": 4,
+          "output": 20,
           "unit": "USD_per_million_tokens"
         },
         "type": "pay_as_you_go"
@@ -13615,7 +13615,7 @@
       "type": "chat"
     },
     "gemini-4-carbon": {
-      "_lastUpdated": "2026-11-13T05:38:46.000Z",
+      "_lastUpdated": "2026-12-01T06:13:17.000Z",
       "_parameters": [
         {
           "defaultValue": 256,
@@ -13800,9 +13800,9 @@
         },
         "currency": "USD",
         "tokens": {
-          "cached_input": 0.1,
-          "input": 2,
-          "output": 10,
+          "cached_input": 0.2,
+          "input": 4,
+          "output": 20,
           "unit": "USD_per_million_tokens"
         },
         "type": "pay_as_you_go"

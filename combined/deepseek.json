@@ -49,7 +49,7 @@
   "id": "deepseek",
   "models": {
     "deepseek-chat": {
-      "_lastUpdated": "2026-05-25T06:21:25.000Z",
+      "_lastUpdated": "2026-11-18T00:19:46.000Z",
       "_parameters": [
         {
           "defaultValue": 256,
@@ -103,9 +103,84 @@
       "pricing": {
         "currency": "USD",
         "tokens": {
-          "cached_input": 0.0028,
-          "input": 0.14,
-          "output": 0.28,
+          "cached_input": 0.006,
+          "input": 0.3,
+          "output": 1.2,
+          "unit": "USD_per_million_tokens"
+        },
+        "type": "pay_as_you_go"
+      },
+      "type": "chat"
+    },
+    "deepseek-flash": {
+      "_lastUpdated": "2026-11-18T00:19:46.000Z",
+      "_parameters": [
+        {
+          "defaultValue": 256,
+          "key": "max_tokens",
+          "maxValue": 384000,
+          "minValue": 1
+        },
+        {
+          "defaultValue": 0.7,
+          "key": "temperature",
+          "maxValue": 1,
+          "minValue": 0
+        },
+        {
+          "defaultValue": null,
+          "key": "stop",
+          "skipValues": [
+            null,
+            []
+          ],
+          "type": "array-of-strings"
+        },
+        {
+          "defaultValue": 1,
+          "key": "top_p",
+          "maxValue": 1,
+          "minValue": 0
+        },
+        {
+          "defaultValue": 1,
+          "key": "n",
+          "maxValue": 10,
+          "minValue": 1
+        },
+        {
+          "defaultValue": true,
+          "key": "stream",
+          "type": "boolean"
+        }
+      ],
+      "features": {
+        "function_calling": true
+      },
+      "id": "deepseek-flash",
+      "max_output_tokens": 384000,
+      "modality": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "pricing": {
+        "additional": {
+          "prices": {
+            "web_search": {
+              "price": 7.5
+            }
+          },
+          "unit": "USD_per_unit"
+        },
+        "currency": "USD",
+        "tokens": {
+          "cached_input": 0.006,
+          "input": 0.3,
+          "output": 1.2,
           "unit": "USD_per_million_tokens"
         },
         "type": "pay_as_you_go"
@@ -113,7 +188,7 @@
       "type": "chat"
     },
     "deepseek-reasoner": {
-      "_lastUpdated": "2026-05-25T06:21:25.000Z",
+      "_lastUpdated": "2026-11-18T00:19:46.000Z",
       "_parameters": [
         {
           "defaultValue": 256,
@@ -167,9 +242,9 @@
       "pricing": {
         "currency": "USD",
         "tokens": {
-          "cached_input": 0.0028,
-          "input": 0.14,
-          "output": 0.28,
+          "cached_input": 0.006,
+          "input": 0.3,
+          "output": 1.2,
           "unit": "USD_per_million_tokens"
         },
         "type": "pay_as_you_go"
@@ -177,7 +252,7 @@
       "type": "chat"
     },
     "deepseek-v4-flash": {
-      "_lastUpdated": "2026-05-21T19:45:06.000Z",
+      "_lastUpdated": "2026-11-18T00:19:46.000Z",
       "_parameters": [
         {
           "defaultValue": 256,
@@ -234,9 +309,9 @@
       "pricing": {
         "currency": "USD",
         "tokens": {
-          "cached_input": 0.0028,
-          "input": 0.14,
-          "output": 0.28,
+          "cached_input": 0.006,
+          "input": 0.3,
+          "output": 1.2,
           "unit": "USD_per_million_tokens"
         },
         "type": "pay_as_you_go"
@@ -244,7 +319,7 @@
       "type": "chat"
     },
     "deepseek-v4-pro": {
-      "_lastUpdated": "2026-05-25T06:21:25.000Z",
+      "_lastUpdated": "2026-11-18T00:19:46.000Z",
       "_parameters": [
         {
           "defaultValue": 256,
@@ -301,9 +376,9 @@
       "pricing": {
         "currency": "USD",
         "tokens": {
-          "cached_input": 0.003625,
-          "input": 0.435,
-          "output": 0.87,
+          "cached_input": 0.044,
+          "input": 1.32,
+          "output": 3.96,
           "unit": "USD_per_million_tokens"
         },
         "type": "pay_as_you_go"

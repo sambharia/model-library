@@ -21803,7 +21803,7 @@
       "type": "text"
     },
     "gpt-image-1-mini": {
-      "_lastUpdated": "2026-02-17T03:06:41.000Z",
+      "_lastUpdated": "2026-11-23T02:48:00.000Z",
       "_parameters": [
         {
           "defaultValue": 128,
@@ -21934,6 +21934,7 @@
           "cached_input": 0.2,
           "image_input": 2.5,
           "input": 2,
+          "output": 8,
           "unit": "USD_per_million_tokens"
         },
         "type": "pay_as_you_go"
@@ -23409,7 +23410,7 @@
       "type": "chat"
     },
     "gpt-image-2.6-flare": {
-      "_lastUpdated": "2026-11-12T06:24:48.000Z",
+      "_lastUpdated": "2026-11-23T02:48:00.000Z",
       "_parameters": [
         {
           "defaultValue": 128,
@@ -23699,6 +23700,7 @@
         "tokens": {
           "image_input": 8,
           "input": 5,
+          "output": 30,
           "unit": "USD_per_million_tokens"
         },
         "type": "pay_as_you_go"
@@ -23706,7 +23708,7 @@
       "type": "text"
     },
     "gpt-image-2.6-sunburst": {
-      "_lastUpdated": "2026-11-12T06:24:48.000Z",
+      "_lastUpdated": "2026-11-23T02:48:00.000Z",
       "_parameters": [
         {
           "defaultValue": 128,
@@ -23996,6 +23998,7 @@
         "tokens": {
           "image_input": 8,
           "input": 5,
+          "output": 30,
           "unit": "USD_per_million_tokens"
         },
         "type": "pay_as_you_go"

@@ -23711,6 +23711,456 @@
       },
       "type": "chat"
     },
+    "gpt-image-2.6-flare": {
+      "_lastUpdated": "2026-12-16T23:41:59.000Z",
+      "_parameters": [
+        {
+          "defaultValue": 256,
+          "key": "max_tokens",
+          "maxValue": 4096,
+          "minValue": 1
+        },
+        {
+          "defaultValue": 0.7,
+          "key": "temperature",
+          "maxValue": 2,
+          "minValue": 0
+        },
+        {
+          "defaultValue": null,
+          "key": "stop",
+          "skipValues": [
+            null,
+            []
+          ],
+          "type": "array-of-strings"
+        },
+        {
+          "defaultValue": 1,
+          "key": "top_p",
+          "maxValue": 1,
+          "minValue": 0
+        },
+        {
+          "defaultValue": 1,
+          "key": "n",
+          "maxValue": 10,
+          "minValue": 1
+        },
+        {
+          "defaultValue": true,
+          "key": "stream",
+          "type": "boolean"
+        }
+      ],
+      "_playground_disabled": true,
+      "id": "gpt-image-2.6-flare",
+      "max_output_tokens": 4096,
+      "modality": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "pricing": {
+        "currency": "USD",
+        "images": {
+          "prices": {
+            "default": {
+              "1024x1024": {
+                "price": 526.8
+              },
+              "1024x1536": {
+                "price": 411.6
+              },
+              "1536x1024": {
+                "price": 411.6
+              },
+              "2048x1152": {
+                "price": 423.9
+              },
+              "2048x2048": {
+                "price": 1070.4
+              },
+              "2160x3840": {
+                "price": 1000.8
+              },
+              "3840x2160": {
+                "price": 1000.8
+              },
+              "default": {
+                "price": 526.8
+              }
+            },
+            "high": {
+              "1024x1024": {
+                "price": 526.8
+              },
+              "1024x1536": {
+                "price": 411.6
+              },
+              "1536x1024": {
+                "price": 411.6
+              },
+              "2048x1152": {
+                "price": 423.9
+              },
+              "2048x2048": {
+                "price": 1070.4
+              },
+              "2160x3840": {
+                "price": 1000.8
+              },
+              "3840x2160": {
+                "price": 1000.8
+              },
+              "default": {
+                "price": 526.8
+              }
+            },
+            "low": {
+              "1024x1024": {
+                "price": 246.9
+              },
+              "1024x1536": {
+                "price": 199.2
+              },
+              "1536x1024": {
+                "price": 199.2
+              },
+              "2048x1152": {
+                "price": 197.7
+              },
+              "2048x2048": {
+                "price": 500.1
+              },
+              "2160x3840": {
+                "price": 467.4
+              },
+              "3840x2160": {
+                "price": 467.4
+              },
+              "default": {
+                "price": 246.9
+              }
+            },
+            "max": {
+              "1024x1024": {
+                "price": 2107.2
+              },
+              "1024x1536": {
+                "price": 1646.4
+              },
+              "1536x1024": {
+                "price": 1646.4
+              },
+              "2048x1152": {
+                "price": 1695
+              },
+              "2048x2048": {
+                "price": 4281.6
+              },
+              "2160x3840": {
+                "price": 4002.6
+              },
+              "3840x2160": {
+                "price": 4002.6
+              },
+              "default": {
+                "price": 2107.2
+              }
+            },
+            "medium": {
+              "1024x1024": {
+                "price": 434.7
+              },
+              "1024x1536": {
+                "price": 339.6
+              },
+              "1536x1024": {
+                "price": 339.6
+              },
+              "2048x1152": {
+                "price": 363.3
+              },
+              "2048x2048": {
+                "price": 883.2
+              },
+              "2160x3840": {
+                "price": 856.5
+              },
+              "3840x2160": {
+                "price": 856.5
+              },
+              "default": {
+                "price": 434.7
+              }
+            },
+            "xhigh": {
+              "1024x1024": {
+                "price": 936.6
+              },
+              "1024x1536": {
+                "price": 737.7
+              },
+              "1536x1024": {
+                "price": 737.7
+              },
+              "2048x1152": {
+                "price": 753.3
+              },
+              "2048x2048": {
+                "price": 1902.9
+              },
+              "2160x3840": {
+                "price": 1779
+              },
+              "3840x2160": {
+                "price": 1779
+              },
+              "default": {
+                "price": 936.6
+              }
+            }
+          }
+        },
+        "tokens": {
+          "image_input": 8,
+          "input": 5,
+          "output": 30,
+          "unit": "USD_per_million_tokens"
+        },
+        "type": "pay_as_you_go"
+      },
+      "type": "text"
+    },
+    "gpt-image-2.6-sunburst": {
+      "_lastUpdated": "2026-12-16T23:41:59.000Z",
+      "_parameters": [
+        {
+          "defaultValue": 256,
+          "key": "max_tokens",
+          "maxValue": 4096,
+          "minValue": 1
+        },
+        {
+          "defaultValue": 0.7,
+          "key": "temperature",
+          "maxValue": 2,
+          "minValue": 0
+        },
+        {
+          "defaultValue": null,
+          "key": "stop",
+          "skipValues": [
+            null,
+            []
+          ],
+          "type": "array-of-strings"
+        },
+        {
+          "defaultValue": 1,
+          "key": "top_p",
+          "maxValue": 1,
+          "minValue": 0
+        },
+        {
+          "defaultValue": 1,
+          "key": "n",
+          "maxValue": 10,
+          "minValue": 1
+        },
+        {
+          "defaultValue": true,
+          "key": "stream",
+          "type": "boolean"
+        }
+      ],
+      "_playground_disabled": true,
+      "id": "gpt-image-2.6-sunburst",
+      "max_output_tokens": 4096,
+      "modality": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "pricing": {
+        "currency": "USD",
+        "images": {
+          "prices": {
+            "default": {
+              "1024x1024": {
+                "price": 526.8
+              },
+              "1024x1536": {
+                "price": 411.6
+              },
+              "1536x1024": {
+                "price": 411.6
+              },
+              "2048x1152": {
+                "price": 423.9
+              },
+              "2048x2048": {
+                "price": 1070.4
+              },
+              "2160x3840": {
+                "price": 1000.8
+              },
+              "3840x2160": {
+                "price": 1000.8
+              },
+              "default": {
+                "price": 526.8
+              }
+            },
+            "high": {
+              "1024x1024": {
+                "price": 526.8
+              },
+              "1024x1536": {
+                "price": 411.6
+              },
+              "1536x1024": {
+                "price": 411.6
+              },
+              "2048x1152": {
+                "price": 423.9
+              },
+              "2048x2048": {
+                "price": 1070.4
+              },
+              "2160x3840": {
+                "price": 1000.8
+              },
+              "3840x2160": {
+                "price": 1000.8
+              },
+              "default": {
+                "price": 526.8
+              }
+            },
+            "low": {
+              "1024x1024": {
+                "price": 246.9
+              },
+              "1024x1536": {
+                "price": 199.2
+              },
+              "1536x1024": {
+                "price": 199.2
+              },
+              "2048x1152": {
+                "price": 197.7
+              },
+              "2048x2048": {
+                "price": 500.1
+              },
+              "2160x3840": {
+                "price": 467.4
+              },
+              "3840x2160": {
+                "price": 467.4
+              },
+              "default": {
+                "price": 246.9
+              }
+            },
+            "max": {
+              "1024x1024": {
+                "price": 2107.2
+              },
+              "1024x1536": {
+                "price": 1646.4
+              },
+              "1536x1024": {
+                "price": 1646.4
+              },
+              "2048x1152": {
+                "price": 1695
+              },
+              "2048x2048": {
+                "price": 4281.6
+              },
+              "2160x3840": {
+                "price": 4002.6
+              },
+              "3840x2160": {
+                "price": 4002.6
+              },
+              "default": {
+                "price": 2107.2
+              }
+            },
+            "medium": {
+              "1024x1024": {
+                "price": 434.7
+              },
+              "1024x1536": {
+                "price": 339.6
+              },
+              "1536x1024": {
+                "price": 339.6
+              },
+              "2048x1152": {
+                "price": 363.3
+              },
+              "2048x2048": {
+                "price": 883.2
+              },
+              "2160x3840": {
+                "price": 856.5
+              },
+              "3840x2160": {
+                "price": 856.5
+              },
+              "default": {
+                "price": 434.7
+              }
+            },
+            "xhigh": {
+              "1024x1024": {
+                "price": 936.6
+              },
+              "1024x1536": {
+                "price": 737.7
+              },
+              "1536x1024": {
+                "price": 737.7
+              },
+              "2048x1152": {
+                "price": 753.3
+              },
+              "2048x2048": {
+                "price": 1902.9
+              },
+              "2160x3840": {
+                "price": 1779
+              },
+              "3840x2160": {
+                "price": 1779
+              },
+              "default": {
+                "price": 936.6
+              }
+            }
+          }
+        },
+        "tokens": {
+          "image_input": 8,
+          "input": 5,
+          "output": 30,
+          "unit": "USD_per_million_tokens"
+        },
+        "type": "pay_as_you_go"
+      },
+      "type": "text"
+    },
     "gpt-oss-120b": {
       "_lastUpdated": "2026-06-25T14:21:56.000Z",
       "_parameters": [
@@ -23835,7 +24285,7 @@
       "type": "text"
     },
     "gpt-realtime-1.5": {
-      "_lastUpdated": "2026-06-25T14:21:56.000Z",
+      "_lastUpdated": "2026-12-17T19:05:43.000Z",
       "_parameters": [
         {
           "defaultValue": 256,
@@ -23902,6 +24352,26 @@
         "type": "pay_as_you_go"
       },
       "type": "text"
+    },
+    "gpt-realtime-15-PPI": {
+      "_config_source": "pricing_only",
+      "_lastUpdated": "2026-12-17T19:05:43.000Z",
+      "id": "gpt-realtime-15-PPI",
+      "pricing": {
+        "currency": "USD",
+        "tokens": {
+          "audio_cached_input": 64,
+          "audio_input": 32,
+          "audio_output": 64,
+          "cache_write": 0.5,
+          "cached_input": 16,
+          "input": 4,
+          "output": 16,
+          "unit": "USD_per_million_tokens"
+        },
+        "type": "pay_as_you_go"
+      },
+      "type": "chat"
     },
     "gpt-realtime-2": {
       "_lastUpdated": "2026-06-25T14:21:56.000Z",
